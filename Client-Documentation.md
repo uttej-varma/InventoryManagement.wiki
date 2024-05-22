@@ -1,7 +1,7 @@
 # Client Documentation (React.js)
 
 
-This section covers the client-side documentation for the Ecommerce project, which is built using React.js and redux-toolkit for state management.
+This section covers the client-side documentation for the Inventory project, which is built using React.js and redux-toolkit for state management.
 
 
 # Getting Started
@@ -17,18 +17,18 @@ Follow these steps to set up the project locally:
 
 1. Clone the repository:
    bash
-   git clone https://github.com/navinujuri/eComm-Assignment
-   cd eComm-Assignment
+   git clone https://github.com/uttej-varma/InventoryManagement.git
+   cd inventory
 
-2. switch branch to client:
+2. switch branch to main:
 
    bash
-   git checkout client
+   git checkout main
 
 3. pull branch :
 
    bash
-   git pull origin client
+   git pull origin main
 
 
 4. Install dependencies:

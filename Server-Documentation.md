@@ -1,7 +1,7 @@
-# e-Commerence Server Documentation
+# Inventory Server Documentation
 
 ## Overview
-This is a e-commerence server App built using expressJs,Aws S3 and MongoDB
+This is a Inventory server App built using expressJs,Aws S3 and MongoDB
 
 # Getting Started
 
@@ -16,12 +16,12 @@ Follow these steps to set up the project locally:
 
 1. Clone the repository:
    bash
-   git clone https://github.com/navinujuri/eComm-Assignment
-   cd eComm-Assignment
+   git clone https://github.com/uttej-varma/InventoryManagement.git
+   cd inventoryBackend
 
-2. switch branch to server:
+2. switch branch to main:
    bash
-   git checkout server
+   git checkout main
 
 
 3. pull branch to local:
@@ -41,10 +41,8 @@ Create a .env file in the root directory and add the following:
 bash
 MONGODB_URL=mongodb://<username>:<password>@<host>:<port>/<database>
 PORT=5000
-accessKeyId=<your-access-key-id>
-secretAccessKey=<your-secret-access-key>
-bucketname=<your-bucket-name>
-AwsBaseUrl=<your-s3-base-url>
+SECRETKEY=<your-secret-access-key>
+
 
 
 ## Running Server
@@ -59,12 +57,15 @@ npm start
 The project provides the following main routes:
 
 - /api/products: CRUD operations for products.
-- /api-docs: for swagger docs.
+- /api/users:  CRUD operations for products.
+- /api/auth:   operations for authorisation.
+- /api/categories: CRUD operations for categories
+- /api/brands : CRUD operations for brands
 
 # API Documentation
 
 ## Overview
-The API provides endpoints for managing products, users, orders, and file uploads.
+The API provides endpoints for managing products, users.
 
 ## Endpoints
 
@@ -72,12 +73,12 @@ The API provides endpoints for managing products, users, orders, and file upload
 
 - *GET /api/products*: Retrieve all products.
 - *GET /api/products/:id*: Retrieve a specific product by ID.
-- *POST /api/products/create*: Create a new product.
-- *PUT /api/products/:id*: Update an existing product.
+- *POST /api/products*: Create a new product.
+- *PATCH /api/products/:id*: Update an existing product.
 - *DELETE /api/products/:id*: Delete a product by ID.
 
 ## postman collection :
-[eComm.postman_collection.json](https://github.com/navinujuri/eComm-Assignment/files/15367591/eComm.postman_collection.json)
+
 
 
 For detailed request and response formats, refer to the Swagger documentation available at /api-docs.
